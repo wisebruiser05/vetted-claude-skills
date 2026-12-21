@@ -1,0 +1,39 @@
+# name	pack	repo	commit	path	license	needs	summary
+# Every row was reviewed at the commit shown. See docs/VETTING.md. Keep rows grouped by pack.
+idea-refine	think	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/idea-refine	MIT	-	Turn a vague idea into a sharp, testable concept
+grill-me	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/productivity/grill-me	MIT	grilling	Type /grill-me: Claude interviews you until your plan has no gaps
+grilling	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/productivity/grilling	MIT	-	The interview engine behind /grill-me (rounds of numbered questions)
+spec-driven-development	think	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/spec-driven-development	MIT	-	Write a clear spec before any code is written
+prototype	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/engineering/prototype	MIT	-	Build a throwaway prototype to answer one design question
+research	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/engineering/research	MIT	-	Research a question from primary sources and save the findings
+source-driven-development	think	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/source-driven-development	MIT	-	Check every approach against official docs before coding it
+teach	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/productivity/teach	MIT	-	Type /teach: learn a topic step by step across sessions
+handoff	think	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/productivity/handoff	MIT	-	Type /handoff: compress this chat so a fresh session can continue
+mcp-builder	agents	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/mcp-builder	Apache-2.0	-	Build MCP servers that give AI agents new tools
+context-engineering	agents	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/context-engineering	MIT	-	Set up the context an agent sees so its output stays sharp
+writing-for-agents	agents	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/productivity/writing-for-agents	MIT	-	Write skills, AGENTS.md and CLAUDE.md that agents actually follow
+claude-md-improver	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919e9c9620743e5246980241	plugins/claude-md-management/skills/claude-md-improver	Apache-2.0	-	Audit and fix the CLAUDE.md files in a repo
+claude-automation-recommender	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919e9c9620743e5246980241	plugins/claude-code-setup/skills/claude-automation-recommender	Apache-2.0	-	Suggest the hooks, subagents and MCP servers a repo would benefit from
+session-report	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919e9c9620743e5246980241	plugins/session-report/skills/session-report	Apache-2.0	-	HTML report of where your Claude Code tokens went
+git-guardrails-claude-code	agents	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/misc/git-guardrails-claude-code	MIT	-	Type /git-guardrails-claude-code: block force-push, reset --hard and friends
+security-and-hardening	code	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/security-and-hardening	MIT	-	Check code that handles input, logins or data against the OWASP Top 10
+api-and-interface-design	code	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/api-and-interface-design	MIT	-	Design APIs and module boundaries that stay stable
+improve-codebase-architecture	code	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/engineering/improve-codebase-architecture	MIT	codebase-design	Find the refactors that make a codebase easier for humans and agents
+codebase-design	code	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/engineering/codebase-design	MIT	-	Shared vocabulary for deep modules, used by improve-codebase-architecture
+webapp-testing	code	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/webapp-testing	Apache-2.0	-	Drive your local web app in a real browser with Playwright
+web-quality-audit	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/web-quality-audit	MIT	performance,core-web-vitals,accessibility,seo,best-practices	One audit covering speed, accessibility, SEO and best practices
+performance	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/performance	MIT	-	Make pages load faster
+core-web-vitals	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/core-web-vitals	MIT	-	Fix LCP, INP and CLS
+accessibility	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/accessibility	MIT	-	WCAG 2.2 accessibility audit and fixes
+seo	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/seo	MIT	-	Meta tags, structured data and sitemaps
+best-practices	web	addyosmani/web-quality-skills	afa8da942115f2961fdbfa80807ea0b232ff6c00	skills/best-practices	MIT	-	Modern web security and code-quality checks
+web-design-guidelines	web	vercel-labs/agent-skills	18e8440f8e9eebe072fe1617bf19af957e942a97	skills/web-design-guidelines	not stated	-	Review UI code against Vercel's Web Interface Guidelines
+react-best-practices	react	vercel-labs/agent-skills	18e8440f8e9eebe072fe1617bf19af957e942a97	skills/react-best-practices	not stated	-	Vercel's React and Next.js performance rules
+composition-patterns	react	vercel-labs/agent-skills	18e8440f8e9eebe072fe1617bf19af957e942a97	skills/composition-patterns	not stated	-	React component patterns that scale
+doc-coauthoring	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/doc-coauthoring	not stated	-	Co-write specs, proposals and design docs step by step
+internal-comms	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/internal-comms	Apache-2.0	-	Status reports, leadership updates, incident write-ups
+canvas-design	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/canvas-design	Apache-2.0	-	Posters and visual art as PNG or PDF
+theme-factory	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/theme-factory	Apache-2.0	-	Apply one of 10 themes (or a new one) to slides, docs and pages
+brand-guidelines	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/brand-guidelines	Apache-2.0	-	Anthropic's brand colours and type, as a template for your own
+web-artifacts-builder	docs	anthropics/skills	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/web-artifacts-builder	Apache-2.0	-	Multi-component React + Tailwind + shadcn/ui artifacts
+client-proposal	docs	.	-	skills/client-proposal	MIT	-	Write a priced, signable client proposal (HTML + A4 PDF) without inventing facts

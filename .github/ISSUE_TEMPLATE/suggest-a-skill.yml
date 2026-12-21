@@ -1,0 +1,25 @@
+name: Suggest a skill
+description: Propose a skill for the vetted list
+labels: [skill-suggestion]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Skill link
+      description: GitHub link to the skill's folder
+      placeholder: https://github.com/owner/repo/tree/main/skills/name
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: What job does it do better than what's listed?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: It has a licence
+        - label: I looked at its scripts (or it has none)

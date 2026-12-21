@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Client] – Proposal for [Project]</title>
+<style>
+/* ---- Change these to match your brand ---- */
+:root{
+  --brand:#1f2a44;      /* headings, rules, cover */
+  --accent:#e8a33d;     /* highlights */
+  --paper:#ffffff;      /* page colour */
+  --ink:#1b1b1b;        /* body text */
+  --muted:#5f6673;
+  --font:"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+
+/* ---- Print layout: A4, page numbers, no number on the cover ---- */
+@page{
+  size:A4; margin:20mm 16mm 22mm;
+  @bottom-center{content:"Page " counter(page) " of " counter(pages); font:8.5pt var(--font); color:#8a8f98}
+}
+@page cover{margin:0; @bottom-center{content:none}}
+
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0}
+body{font:10.5pt/1.55 var(--font);color:var(--ink);background:var(--paper)}
+section{position:relative}
+.break{break-before:page}
+h1{font-size:20pt;font-weight:700;color:var(--brand);margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--brand);break-after:avoid}
+h2{font-size:12.5pt;margin:18px 0 6px;color:var(--brand);break-after:avoid}
+p{margin:0 0 9px}
+ul,ol{margin:4px 0 10px;padding-left:20px}
+li{margin:2px 0}
+.lead{color:#333}
+.small{font-size:9pt;color:var(--muted)}
+
+/* key facts strip */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 16px}
+.facts div{border-top:3px solid var(--accent);padding:8px 2px 0}
+.facts span{display:block;font-size:8pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.facts b{font-size:13pt;color:var(--brand)}
+
+/* status chips */
+.chip{display:inline-block;font-size:7.8pt;font-weight:700;padding:1px 7px;border-radius:9px;white-space:nowrap;vertical-align:1px}
+.chip.confirm{background:#fbefd5;color:#7a5410}
+.chip.optional{background:#e2edf9;color:#1d4f8f}
+.chip.included{background:#e2f1e6;color:#1d5e33}
+.ph{background:#fff3b0;border:1px dashed #b38f00;padding:0 3px}
+
+ol.req li{margin-bottom:7px}
+.note{font-size:9.5pt;border-left:3px solid var(--accent);padding:6px 10px;background:#faf7f1}
+ul.yes,ul.no{list-style:none;padding-left:0}
+ul.yes li:before{content:"✓";color:#1d7a3f;font-weight:700;margin-right:8px}
+ul.no li:before{content:"✕";color:#a3271f;font-weight:700;margin-right:8px}
+
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.8pt}
+th{background:#eef0f4;text-align:left;font-weight:700}
+th,td{border:1px solid #c5cad3;padding:7px 9px;vertical-align:top}
+.r{text-align:right}
+tr.total td{font-weight:700;background:#f6f7f9}
+tr{break-inside:avoid}
+
+.signs{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+.signs div{border-top:1px solid var(--ink);padding-top:8px;min-height:40mm}
+.end{text-align:center;margin-top:40px;color:var(--muted)}
+
+/* cover */
+.cover{page:cover;height:297mm;width:210mm;padding:28mm 20mm;background:var(--brand);color:#fff;display:flex;flex-direction:column}
+.cover .logos{display:flex;justify-content:space-between;align-items:center;height:22mm}
+.cover .logos img{max-height:22mm;max-width:60mm}
+.cover h1{color:#fff;border:0;font-size:30pt;line-height:1.2;margin:auto 0 10px}
+.cover .sub{font-size:12pt;opacity:.85;margin-bottom:auto}
+.cover .meta{display:grid;grid-template-columns:1fr 1fr;gap:12mm;font-size:10pt;border-top:1px solid rgba(255,255,255,.35);padding-top:8mm}
+.cover .meta b{display:block;font-size:8pt;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:3px}
+
+/* screen preview: show pages as sheets */
+@media screen{
+  html{background:#d9dce1}
+  body{max-width:210mm;margin:0 auto}
+  section:not(.cover){padding:20mm 16mm;border-top:1px dashed #c5cad3}
+}
+</style>
+</head>
+<body>
+
+<!-- Cover. Replace the logo src values with data:image/png;base64,... -->
+<section class="cover">
+  <div class="logos">
+    <img src="" alt="[Your company] logo">
+    <img src="" alt="[Client] logo">
+  </div>
+  <h1>Proposal for<br>[Project name]</h1>
+  <p class="sub">[Module] · [Module] · [Module]</p>
+  <div class="meta">
+    <div><b>Prepared for</b>[Client name]<br>[Contact person, title]</div>
+    <div><b>Prepared by</b>[Your company]<br>[Your name, title]</div>
+    <div><b>Proposal no.</b>[ABC-2026-001]</div>
+    <div><b>Date</b>[DD Month YYYY] · valid until [DD Month YYYY]</div>
+  </div>
+</section>
+
+<section class="break">
+  <h1>1. Overview</h1>
+  <div class="facts">
+    <div><span>Fixed price</span><b>[Currency 00,000]</b></div>
+    <div><span>Go-live</span><b>[00 weeks]</b></div>
+    <div><span>Warranty</span><b>[3 months]</b></div>
+    <div><span>[Key fact]</span><b>[Value]</b></div>
+  </div>
+  <p>[One paragraph: what will be built, for whom, and the result the client gets.]</p>
+  <ul>
+    <li><b>[Launch scope]:</b> [what is live on day one]</li>
+    <li><b>[Later phase]:</b> [what follows and when]</li>
+  </ul>
+</section>
+
+<section class="break">
+  <h1>2. Your requirements and our response</h1>
+  <p class="lead">[One sentence on how this section works.] Items marked <span class="chip confirm">To confirm</span> need an answer from you before we start.</p>
+  <h2>[Team or theme]</h2>
+  <ol class="req">
+    <li><b>[Requirement].</b> [How we meet it.] <span class="chip included">Included</span></li>
+    <li><b>[Requirement].</b> [How we meet it.] <span class="chip confirm">To confirm: [what]</span></li>
+  </ol>
+  <h2>[Team or theme]</h2>
+  <ol class="req" start="3">
+    <li><b>[Requirement].</b> [How we meet it.] <span class="chip optional">Optional</span></li>
+  </ol>
+</section>
+
+<section class="break">
+  <h1>3. Solution and scope</h1>
+  <!-- Optional: an inline <svg> architecture diagram labelled with the client's names -->
+  <h2>3.1 [Module]</h2>
+  <ul><li>[Feature]</li><li>[Feature]</li></ul>
+  <h2>3.2 [Module]</h2>
+  <ul><li>[Feature]</li><li>[Feature]</li></ul>
+
+  <h1 style="margin-top:26px">4. Integrations and data</h1>
+  <p>[What we connect to, and what we do not change in the client's systems.]</p>
+  <ul>
+    <li><b>[Data set]:</b> [System A] → [System B], [every 15 minutes / nightly / on change]</li>
+  </ul>
+  <p class="note">[What is delivered in the first milestone.]</p>
+</section>
+
+<section class="break">
+  <h1>5. Hosting, security and other costs</h1>
+  <ul>
+    <li><b>Hosting:</b> [where, and whose account]</li>
+    <li><b>Security:</b> [encryption, backups, access control]</li>
+    <li><b>Ownership:</b> [who owns code, data and accounts]</li>
+  </ul>
+  <h2>Costs outside our price</h2>
+  <ul><li>[Third-party service]: approx. [amount] per [month/year], paid by you directly</li></ul>
+
+  <h1 style="margin-top:26px">6. Milestones and timeline</h1>
+  <ul>
+    <li><b>M1 – [Name]</b> (weeks 1–2): [outcome]</li>
+    <li><b>M2 – [Name]</b> (weeks 3–6): [outcome]</li>
+    <li><b>M3 – Go-live</b> (week [00]): [outcome]</li>
+  </ul>
+  <p class="note">The timeline assumes [approvals within 3 working days, data ready by M2, …].</p>
+</section>
+
+<section class="break">
+  <h1>7. Commercial proposal</h1>
+  <table>
+    <thead><tr><th>Service</th><th class="r" style="width:28%">Price</th></tr></thead>
+    <tbody>
+      <tr><td><b>[Development and implementation]</b> – [one-line scope]</td><td class="r">[00,000.00]</td></tr>
+      <tr><td>[Tax, e.g. VAT at 00%]</td><td class="r">[0,000.00]</td></tr>
+      <tr class="total"><td>Total</td><td class="r">[00,000.00]</td></tr>
+    </tbody>
+  </table>
+  <h2>Payment terms</h2>
+  <ul><li>[50%] on signing</li><li>[40%] on [milestone]</li><li>[10%] on go-live</li></ul>
+  <h2>Not included</h2>
+  <ul class="no"><li>[Exclusion]</li></ul>
+  <h2>Optional additions</h2>
+  <ul><li><b>[Extra]:</b> [price], adds [time]</li></ul>
+  <h2>Maintenance plan</h2>
+  <p>[What it covers, response times, yearly price.]</p>
+</section>
+
+<section class="break">
+  <h1>8. What we need from you</h1>
+  <ul><li>[A named contact who can approve decisions within (x) days]</li><li>[Access, data, devices]</li></ul>
+  <h2>Assumptions</h2>
+  <ul><li>[Assumption]</li></ul>
+  <h2>Warranty and support</h2>
+  <p>[Warranty length, what it covers, how to report issues.]</p>
+
+  <h1 style="margin-top:26px">About [your company]</h1>
+  <p>[The user's standard paragraph, as supplied. Add client logos, certifications or awards only if supplied.]</p>
+</section>
+
+<section class="break">
+  <h1>Terms</h1>
+  <p class="small"><span class="chip confirm">To confirm</span> Have these terms reviewed by someone qualified before sending.</p>
+  <h2>Change requests</h2><p>[…]</p>
+  <h2>Acceptance and testing</h2><p>[…]</p>
+  <h2>Delays</h2><p>[…]</p>
+  <h2>Cancellation</h2><p>[…]</p>
+  <h2>Ownership</h2><p>[…]</p>
+  <h2>Confidentiality</h2><p>[…]</p>
+  <h2>Limitation of liability</h2><p>[…]</p>
+  <h2>Governing law</h2><p>[…]</p>
+</section>
+
+<section class="break">
+  <h1>Acceptance</h1>
+  <p>By signing below, both parties accept this proposal and its terms.</p>
+  <div class="signs">
+    <div><b>[Your company]</b><br>Name: [Name]<br>Title: [Title]<br>Date:</div>
+    <div><b>[Client]</b><br>Name:<br>Title:<br>Date:</div>
+  </div>
+  <p class="end">— End of document —</p>
+</section>
+
+</body>
+</html>
