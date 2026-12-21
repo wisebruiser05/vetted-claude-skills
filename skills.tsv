@@ -16,6 +16,8 @@ claude-md-improver	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919
 claude-automation-recommender	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919e9c9620743e5246980241	plugins/claude-code-setup/skills/claude-automation-recommender	Apache-2.0	-	Suggest the hooks, subagents and MCP servers a repo would benefit from
 session-report	agents	anthropics/claude-plugins-official	c9308d8f85c0dd11919e9c9620743e5246980241	plugins/session-report/skills/session-report	Apache-2.0	-	HTML report of where your Claude Code tokens went
 git-guardrails-claude-code	agents	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/misc/git-guardrails-claude-code	MIT	-	Type /git-guardrails-claude-code: block force-push, reset --hard and friends
+groq-setup	agents	.	-	skills/groq-setup	MIT	-	Groq keys, models and 429s: tells a per-minute limit from a used-up daily quota
+lm-studio-setup	agents	.	-	skills/lm-studio-setup	MIT	-	Use a local LM Studio model from another PC or Docker; checker pinpoints why it can't connect
 security-and-hardening	code	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/security-and-hardening	MIT	-	Check code that handles input, logins or data against the OWASP Top 10
 api-and-interface-design	code	addyosmani/agent-skills	6d9652ef3c1d10676d2bd61284e66c86cd3c6b41	skills/api-and-interface-design	MIT	-	Design APIs and module boundaries that stay stable
 improve-codebase-architecture	code	mattpocock/skills	6634aff3416b6cd9cc6ac825ab68349096ff35eb	skills/engineering/improve-codebase-architecture	MIT	codebase-design	Find the refactors that make a codebase easier for humans and agents

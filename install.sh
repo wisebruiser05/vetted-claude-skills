@@ -152,7 +152,7 @@ while IFS=$'\t' read -r name _pack repo commit path license _needs _summary; do
   printf '%s\n' "$stamp" > "$stage/$MARKER"
   rm -rf "$target"
   mv "$stage" "$target"
-  echo "${verb}ed$( [ "$verb" = install ] && echo '      ' || echo '       ')$name"
+  printf '%-15s%s\n' "${verb%e}ed" "$name"
   done_n=$((done_n + 1))
 done < <(rows)
 

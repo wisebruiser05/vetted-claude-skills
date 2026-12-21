@@ -9,7 +9,7 @@ Open an issue with the "Suggest a skill" form. Link the repo and say what job it
 ## Add or re-pin a skill (pull request)
 
 1. Add one row to `skills.tsv`, in its pack's group. Use a full 40-character commit SHA, never a branch name.
-2. Run `./install.sh -n <skill>`, then `./install.sh <skill> --dest /tmp/try` to prove it installs.
+2. Run `./tools/update-readme.sh` to refresh the README tables, then `./install.sh -n <skill>`, then `./install.sh <skill> --dest /tmp/try` to prove it installs.
 3. In the PR description, fill in the review checklist from the template:
    - every script read, and what it touches (network, files, processes)
    - `SKILL.md` and reference files checked for remote fetches, hooks, credential use and instructions to ignore the user

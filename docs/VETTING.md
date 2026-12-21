@@ -39,6 +39,8 @@ Most skills are only instructions: they change how Claude works and run nothing 
 | `web-quality-audit` | `analyze.sh` is read-only. It greps your HTML files and prints JSON. Needs `jq`. |
 | `canvas-design` | Ships about 5 MB of open-licence fonts. |
 | `client-proposal` | Written for this repo. `render_pdf.py` opens your local HTML file in headless Chromium and saves a PDF. |
+| `groq-setup` | Written for this repo. `groq_check.py` (standard library only) reads `GROQ_API_KEY` from your environment or `./.env`, never prints it, and talks only to `api.groq.com`. Listing models uses no tokens; `--probe` sends one 8-token request. |
+| `lm-studio-setup` | Written for this repo. `lmstudio_check.py` (standard library only) connects only to the LM Studio address you give it. `--chat` sends one short prompt. |
 
 ## Rejected, and why
 
